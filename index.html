@@ -12,7 +12,12 @@
 <body>
   <header id="top" class="site-header">
     <a href="#top" class="brand-logo">Effulgent Enterprises</a>
-    <nav aria-label="Primary Navigation">
+    <button type="button" class="menu-toggle" id="menuToggle" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation menu">
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+    </button>
+    <nav id="primaryNav" class="primary-nav" aria-label="Primary Navigation">
       <ul class="nav-list">
         <li><a href="#about">About</a></li>
         <li><a href="#author">Author</a></li>
@@ -1191,6 +1196,76 @@
       attachFormFeedback('bookingForm', 'bookingStatus', 'Thank you! Your inquiry has been received by Effulgent Enterprises LLC. Our team will follow up within 24–48 business hours.');
       attachFormFeedback('newsletterForm', 'newsletterStatus', 'Welcome to the Effulgent Inner Circle! You are subscribed for priority event & release alerts.');
       attachFormFeedback('contactForm', 'contactStatus', 'Thank you for reaching out! Your message has been logged for Empress Shay Amor & Effulgent Enterprises.');
-    </script>
+    
+    // Mobile Hamburger Menu Toggle
+    (function() {
+      var toggle = document.getElementById('menuToggle');
+      var nav = document.getElementById('primaryNav');
+      if (!toggle || !nav) return;
+
+      function setMenuOpen(isOpen) {
+        toggle.setAttribute('aria-expanded', String(isOpen));
+        nav.classList.toggle('is-open', isOpen);
+      }
+
+      toggle.addEventListener('click', function() {
+        var isOpen = toggle.getAttribute('aria-expanded') === 'true';
+        setMenuOpen(!isOpen);
+      });
+
+      nav.querySelectorAll('a').forEach(function(link) {
+        link.addEventListener('click', function() {
+          setMenuOpen(false);
+        });
+      });
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+          setMenuOpen(false);
+          toggle.focus();
+        }
+      });
+
+      window.addEventListener('resize', function() {
+        if (window.innerWidth > 860) {
+          setMenuOpen(false);
+        }
+      });
+    })();
+
+    // Active Section Scroll Highlighting
+    (function() {
+      var navLinks = document.querySelectorAll('.nav-list a[href^="#"]');
+      var sections = [];
+      navLinks.forEach(function(link) {
+        var target = document.querySelector(link.getAttribute('href'));
+        if (target) sections.push({ id: target.id, el: target, link: link });
+      });
+
+      function updateActiveLink() {
+        var scrollPos = window.scrollY + 180;
+        var current = null;
+
+        sections.forEach(function(item) {
+          if (item.el.offsetTop <= scrollPos) {
+            current = item;
+          }
+        });
+
+        sections.forEach(function(item) {
+          var isActive = current && item.id === current.id;
+          item.link.classList.toggle('active', Boolean(isActive));
+          if (isActive) {
+            item.link.setAttribute('aria-current', 'location');
+          } else {
+            item.link.removeAttribute('aria-current');
+          }
+        });
+      }
+
+      window.addEventListener('scroll', updateActiveLink, { passive: true });
+      updateActiveLink();
+    })();
+  </script>
   </body>
   </html>
