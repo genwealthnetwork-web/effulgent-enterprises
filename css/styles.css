@@ -1507,3 +1507,470 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* ONLINE STORE SECTION */
+.store-section {
+  padding: 6.5rem 6%;
+  background:
+    radial-gradient(circle at 50% 15%, rgba(212, 175, 55, 0.1) 0%, transparent 55%),
+    var(--bg-obsidian);
+  border-bottom: 1px solid var(--border-gold);
+  scroll-margin-top: 5rem;
+}
+
+.store-container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.85rem;
+}
+
+.product-card {
+  position: relative;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+}
+
+.featured-product {
+  border-color: var(--border-gold);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
+}
+
+.product-badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 2;
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  background-color: rgba(10, 10, 10, 0.88);
+  color: var(--gold);
+  border: 1px solid var(--border-gold);
+  padding: 0.25rem 0.65rem;
+}
+
+.product-visual {
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(145deg, #1e1a12 0%, #0b0a09 100%);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.product-crest {
+  color: var(--gold);
+  font-size: 1.25rem;
+  margin-bottom: 0.6rem;
+}
+
+.product-art-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--ivory);
+  line-height: 1.15;
+  margin-bottom: 0.35rem;
+}
+
+.product-art-sub {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  opacity: 0.85;
+}
+
+.product-info {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.product-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.product-header h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.45rem;
+  color: var(--ivory);
+  line-height: 1.2;
+}
+
+.product-price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.product-info p {
+  font-size: 0.88rem;
+  color: var(--champagne);
+  font-weight: 300;
+  line-height: 1.55;
+  margin-bottom: 1.5rem;
+}
+
+.btn-full {
+  width: 100%;
+  text-align: center;
+  margin-top: auto;
+  cursor: pointer;
+}
+
+/* BOOKING & COLLABORATIONS PORTAL */
+.booking-section {
+  padding: 6.5rem 6%;
+  background-color: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-gold);
+  scroll-margin-top: 5rem;
+}
+
+.booking-container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.15fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.booking-opportunities {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.opportunity-card {
+  background-color: var(--bg-obsidian);
+  border: 1px solid var(--border-subtle);
+  padding: 1.5rem;
+  transition: border-color 0.25s ease;
+}
+
+.opportunity-card:hover {
+  border-color: var(--gold);
+}
+
+.opp-tag {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.35rem;
+}
+
+.opportunity-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.42rem;
+  color: var(--ivory);
+  margin-bottom: 0.35rem;
+}
+
+.opportunity-card p {
+  font-size: 0.88rem;
+  color: var(--champagne);
+  font-weight: 300;
+  line-height: 1.55;
+}
+
+/* Luxury Forms */
+.form-panel {
+  background-color: var(--bg-obsidian);
+  border: 1px solid var(--border-gold);
+  padding: 2.35rem;
+}
+
+.form-panel h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.85rem;
+  color: var(--gold);
+  margin-bottom: 0.35rem;
+}
+
+.form-panel-sub {
+  font-size: 0.88rem;
+  color: var(--champagne);
+  font-weight: 300;
+  margin-bottom: 1.65rem;
+}
+
+.effulgent-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-group label {
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--champagne);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  background-color: #141311;
+  border: 1px solid var(--border-subtle);
+  color: var(--ivory);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  padding: 0.8rem 0.95rem;
+  border-radius: 2px;
+  transition: border-color 0.25s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.form-status {
+  font-size: 0.86rem;
+  color: var(--gold-light);
+  min-height: 1.2rem;
+  margin-top: 0.25rem;
+}
+
+/* CONTACT & NEWSLETTER SECTION */
+.contact-section {
+  padding: 6.5rem 6%;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.1) 0%, transparent 55%),
+    var(--bg-obsidian);
+  border-bottom: 1px solid var(--border-gold);
+  scroll-margin-top: 5rem;
+}
+
+.contact-container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.newsletter-box {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  background: linear-gradient(135deg, #1a1610 0%, #0e0d0b 100%);
+  border: 1px solid var(--gold);
+  padding: 2.75rem;
+  margin-bottom: 4.5rem;
+}
+
+.newsletter-copy h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.9rem, 3.2vw, 2.65rem);
+  color: var(--ivory);
+  line-height: 1.15;
+  margin-bottom: 0.6rem;
+}
+
+.newsletter-copy p {
+  font-size: 0.94rem;
+  color: var(--champagne);
+  font-weight: 300;
+}
+
+.newsletter-input-group {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.newsletter-input-group input {
+  flex: 1;
+  background-color: var(--bg-obsidian);
+  border: 1px solid var(--border-gold);
+  color: var(--ivory);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.92rem;
+  padding: 0.9rem 1rem;
+}
+
+.newsletter-input-group input:focus {
+  outline: none;
+  border-color: var(--gold-light);
+}
+
+.newsletter-input-group button {
+  cursor: pointer;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.15fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.contact-info-panel h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.25rem;
+  color: var(--ivory);
+  margin-bottom: 0.75rem;
+}
+
+.contact-lead {
+  color: var(--champagne);
+  font-weight: 300;
+  font-size: 0.96rem;
+  margin-bottom: 2rem;
+}
+
+.contact-details-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 2.25rem;
+}
+
+.contact-detail-item span {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.2rem;
+}
+
+.contact-detail-item a,
+.contact-detail-item p {
+  color: var(--ivory);
+  text-decoration: none;
+  font-size: 0.96rem;
+}
+
+.contact-detail-item a:hover {
+  color: var(--gold);
+}
+
+.social-heading {
+  display: block;
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  margin-bottom: 0.85rem;
+}
+
+.social-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.social-pills a {
+  border: 1px solid var(--border-gold);
+  color: var(--gold-light);
+  text-decoration: none;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.55rem 1rem;
+  transition: all 0.25s ease;
+}
+
+.social-pills a:hover {
+  background-color: var(--gold);
+  color: var(--bg-obsidian);
+}
+
+/* Enhanced Footer */
+.footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.footer-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.35rem;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.footer-nav a {
+  color: var(--champagne);
+  text-decoration: none;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: color 0.25s ease;
+}
+
+.footer-nav a:hover {
+  color: var(--gold);
+}
+
+@media (max-width: 960px) {
+  .products-grid,
+  .booking-grid,
+  .newsletter-box,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-row,
+  .newsletter-input-group {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+  }
+
+  .form-panel,
+  .newsletter-box {
+    padding: 1.75rem;
+  }
+}
