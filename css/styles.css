@@ -755,3 +755,450 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* EVENTS & EXPERIENCES SECTION */
+.events-section {
+  padding: 6.5rem 6%;
+  background-color: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-gold);
+  scroll-margin-top: 5rem;
+}
+
+.events-container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.section-header-center {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 4rem;
+}
+
+.section-header-center h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  color: var(--gold);
+  margin-bottom: 0.75rem;
+}
+
+.section-intro {
+  color: var(--champagne);
+  font-weight: 300;
+  font-size: 1.02rem;
+}
+
+/* Signature Experience Feature: Paint & Poetry */
+.signature-experience {
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  gap: 3.5rem;
+  align-items: center;
+  background: linear-gradient(145deg, #171410 0%, #0d0c0a 100%);
+  border: 1px solid var(--border-gold);
+  padding: 2.75rem;
+  margin-bottom: 4.5rem;
+}
+
+.experience-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--gold);
+  background: radial-gradient(circle at center, #221c12 0%, #0a0a0a 80%);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.experience-frame img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.experience-fallback {
+  position: absolute;
+  inset: 12px;
+  border: 1px solid var(--border-gold);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.exp-badge {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  margin-bottom: 0.6rem;
+}
+
+.exp-emblem {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--gold);
+  line-height: 1.15;
+}
+
+.exp-sub {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ivory);
+  opacity: 0.75;
+  margin-top: 0.65rem;
+}
+
+.experience-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--bg-obsidian);
+  background-color: var(--gold);
+  padding: 0.25rem 0.7rem;
+  font-weight: 600;
+  margin-bottom: 0.85rem;
+}
+
+.signature-content h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  color: var(--ivory);
+  line-height: 1.1;
+  margin-bottom: 0.65rem;
+}
+
+.experience-lead {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.32rem;
+  color: var(--gold-light);
+  margin-bottom: 1rem;
+}
+
+.experience-body {
+  color: var(--champagne);
+  font-weight: 300;
+  font-size: 0.96rem;
+  margin-bottom: 1.35rem;
+}
+
+.experience-body strong {
+  color: var(--ivory);
+  font-weight: 500;
+}
+
+.experience-highlights {
+  list-style: none;
+  margin-bottom: 1.75rem;
+}
+
+.experience-highlights li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  color: var(--ivory);
+  font-size: 0.9rem;
+  margin-bottom: 0.45rem;
+}
+
+.experience-highlights span {
+  color: var(--gold);
+}
+
+.experience-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Upcoming Event Calendar */
+.calendar-block {
+  margin-bottom: 4.5rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.block-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.block-heading h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.95rem;
+  color: var(--ivory);
+}
+
+.events-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.event-card {
+  display: grid;
+  grid-template-columns: 120px 1fr auto;
+  gap: 2rem;
+  align-items: center;
+  background-color: var(--bg-obsidian);
+  border: 1px solid var(--border-subtle);
+  padding: 1.75rem;
+  transition: border-color 0.25s ease;
+}
+
+.event-card:hover {
+  border-color: var(--gold);
+}
+
+.event-date-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem 0.5rem;
+  border: 1px solid var(--border-gold);
+  background-color: rgba(212, 175, 55, 0.06);
+}
+
+.event-month {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.event-day {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--ivory);
+  line-height: 1.15;
+}
+
+.event-time {
+  font-size: 0.72rem;
+  color: var(--champagne);
+  opacity: 0.85;
+  margin-top: 0.2rem;
+}
+
+.event-category {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.3rem;
+}
+
+.event-info h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.55rem;
+  color: var(--ivory);
+  margin-bottom: 0.25rem;
+}
+
+.event-venue {
+  font-size: 0.84rem;
+  color: var(--gold-light);
+  margin-bottom: 0.55rem;
+}
+
+.event-desc {
+  font-size: 0.9rem;
+  color: var(--champagne);
+  font-weight: 300;
+  line-height: 1.55;
+}
+
+.event-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.65rem;
+  min-width: 195px;
+}
+
+.ticket-tier {
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  opacity: 0.85;
+}
+
+/* Previous Event Recaps */
+.recaps-block {
+  margin-bottom: 4rem;
+}
+
+.recaps-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+}
+
+.recap-card {
+  background-color: var(--bg-obsidian);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+  transition: border-color 0.25s ease;
+}
+
+.recap-card:hover {
+  border-color: var(--gold);
+}
+
+.recap-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #1b1711 0%, #0a0a0a 100%);
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.recap-media img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.recap-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  gap: 0.4rem;
+}
+
+.recap-fallback p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.08em;
+  color: var(--champagne);
+}
+
+.recap-body {
+  padding: 1.6rem;
+}
+
+.recap-meta {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.35rem;
+}
+
+.recap-body h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.45rem;
+  color: var(--ivory);
+  margin-bottom: 0.5rem;
+}
+
+.recap-body p {
+  font-size: 0.9rem;
+  color: var(--champagne);
+  font-weight: 300;
+  line-height: 1.55;
+}
+
+/* Artist, Vendor & Sponsorship Banner */
+.participation-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2.25rem 2.5rem;
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.1) 0%, rgba(10, 10, 10, 0.95) 100%);
+  border: 1px solid var(--border-gold);
+}
+
+.participation-text {
+  max-width: 620px;
+}
+
+.participation-text h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.85rem;
+  color: var(--ivory);
+  margin-bottom: 0.4rem;
+}
+
+.participation-text p {
+  font-size: 0.92rem;
+  color: var(--champagne);
+  font-weight: 300;
+}
+
+.participation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+@media (max-width: 960px) {
+  .signature-experience {
+    grid-template-columns: 1fr;
+    padding: 2rem;
+    gap: 2rem;
+  }
+
+  .event-card {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .event-date-badge {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 0.75rem;
+    padding: 0.65rem 1rem;
+  }
+
+  .event-cta {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 680px) {
+  .recaps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .participation-banner {
+    padding: 1.75rem;
+  }
+}
