@@ -476,3 +476,282 @@ body {
     padding: 3.5rem 5% 4rem;
   }
 }
+
+/* AUTHOR SPOTLIGHT SECTION */
+.author-section {
+  padding: 6.5rem 6%;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.1) 0%, transparent 52%),
+    var(--bg-obsidian);
+  border-bottom: 1px solid var(--border-gold);
+  scroll-margin-top: 5rem;
+}
+
+.author-container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.author-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.25fr;
+  gap: 4.5rem;
+  align-items: center;
+}
+
+.book-showcase {
+  text-align: center;
+}
+
+.book-cover-frame {
+  position: relative;
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 2 / 3;
+  margin: 0 auto 1.25rem;
+  background: linear-gradient(155deg, #1d1912 0%, #090807 65%, #17130c 100%);
+  border: 1px solid var(--gold);
+  border-radius: 2px 6px 6px 2px;
+  box-shadow:
+    -12px 18px 38px rgba(0, 0, 0, 0.85),
+    0 0 28px rgba(212, 175, 55, 0.14);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.book-spine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 14px;
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.35), rgba(0, 0, 0, 0.65), rgba(212, 175, 55, 0.15));
+  z-index: 3;
+  pointer-events: none;
+}
+
+.book-cover-frame img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.book-cover-fallback {
+  position: absolute;
+  inset: 14px 14px 14px 22px;
+  border: 1px solid var(--border-gold);
+  padding: 2rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.book-ornament {
+  color: var(--gold);
+  font-size: 1.35rem;
+}
+
+.book-cover-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.15rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.book-cover-title span {
+  font-size: 1.1rem;
+  font-style: italic;
+  text-transform: lowercase;
+  color: var(--champagne);
+  font-weight: 400;
+}
+
+.book-divider {
+  width: 55px;
+  height: 1px;
+  background-color: var(--gold);
+}
+
+.book-cover-sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--ivory);
+  line-height: 1.35;
+}
+
+.book-cover-author {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--champagne);
+}
+
+.book-caption {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--champagne);
+  opacity: 0.8;
+}
+
+.book-details h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.2rem, 4vw, 3.3rem);
+  color: var(--ivory);
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.book-subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: clamp(1.35rem, 2.3vw, 1.75rem);
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.book-byline {
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  margin-bottom: 1.65rem;
+}
+
+.book-byline strong {
+  color: var(--gold-light);
+  font-weight: 600;
+}
+
+.book-synopsis {
+  color: var(--champagne);
+  font-weight: 300;
+  font-size: 1.02rem;
+  margin-bottom: 1.75rem;
+}
+
+.book-themes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.theme-pill {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.theme-icon {
+  color: var(--gold);
+  font-size: 0.95rem;
+  margin-top: 0.15rem;
+}
+
+.theme-pill strong {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.18rem;
+  color: var(--ivory);
+  margin-bottom: 0.15rem;
+}
+
+.theme-pill span {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--champagne);
+  font-weight: 300;
+  line-height: 1.45;
+}
+
+.book-excerpt {
+  background-color: rgba(212, 175, 55, 0.05);
+  border: 1px solid var(--border-gold);
+  padding: 1.35rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.excerpt-label {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.book-excerpt p {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.3rem;
+  color: var(--ivory);
+  line-height: 1.5;
+}
+
+.purchase-box {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.purchase-box h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.45rem;
+  color: var(--gold);
+  margin-bottom: 0.35rem;
+}
+
+.purchase-note {
+  font-size: 0.88rem;
+  color: var(--champagne);
+  font-weight: 300;
+  margin-bottom: 1.25rem;
+}
+
+.purchase-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-text {
+  color: var(--gold-light);
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.5rem 0.25rem;
+  transition: color 0.25s ease;
+}
+
+.btn-text:hover {
+  color: var(--ivory);
+}
+
+@media (max-width: 960px) {
+  .author-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .book-themes {
+    grid-template-columns: 1fr;
+  }
+}
